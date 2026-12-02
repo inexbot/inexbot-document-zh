@@ -1,4 +1,4 @@
-﻿---
+---
 title: "纳博特机器人自动标定系统 NexAutoCail 标定操作手册"
 description: " NexAutoCail系统标定指南"
 author: "ShenJL"
@@ -26,7 +26,7 @@ language: "zh-CN"
 
 双击打开软件，选择符合的机器人类型、项目（校准或性能测试）；标定仪类型默认为"API"，标定刚度默认为"否"，刚度标定暂时只支持六轴串联多关节机型。选择好后点击【进入】。
 
-![软件初始配置界面](assets/D_image1.png)
+![软件初始配置界面](assets-NexAutoCailCalibration/D_image1.png)
 
 <p align="center">图1　软件初始配置界面</p>
 
@@ -34,13 +34,13 @@ language: "zh-CN"
 
 1. 点击【控制器】，输入连接控制器的IP地址（下图以192.168.2.15为例），点击【连接】。
 
-![控制器连接弹窗](assets/D_image2.png)
+![控制器连接弹窗](assets-NexAutoCailCalibration/D_image2.png)
 
 <p align="center">图2　控制器连接弹窗</p>
 
 2. 连接上控制器后，软件会自动读取机器人DH参数，以及当前位置的关节坐标及直角坐标点位信息。
 
-![控制器参数读取界面](assets/D_image3.png)
+![控制器参数读取界面](assets-NexAutoCailCalibration/D_image3.png)
 
 <p align="center">图3　控制器参数读取界面</p>
 
@@ -48,19 +48,19 @@ language: "zh-CN"
 
 1. 点击【标定仪】，点击弹窗中的【连接】。
 
-![标定仪主界面](assets/D_image4.png)
+![标定仪主界面](assets-NexAutoCailCalibration/D_image4.png)
 
 <p align="center">图4　标定仪主界面</p>
 
 2. 点击【连接】后，依次点击【Connect Tracker】、【OK】（IP无需更改，API激光标定仪默认IP为192.168.0.168）。
 
-![Tracker连接弹窗](assets/D_image5.png)
+![Tracker连接弹窗](assets-NexAutoCailCalibration/D_image5.png)
 
 <p align="center">图5　Tracker 连接弹窗</p>
 
 3. 成功连接标定仪后，弹窗内会显示当前激光标定仪靶球的实时位置信息。
 
-![标定仪连接成功界面](assets/D_image6.png)
+![标定仪连接成功界面](assets-NexAutoCailCalibration/D_image6.png)
 
 <p align="center">图6　标定仪连接成功界面</p>
 
@@ -91,11 +91,11 @@ language: "zh-CN"
 
 设置好"点数、姿态变化、轴限位、最小移动距离、关节最小移动角度、添加单轴运动"等信息（若设置了轴限位需填好相应数值），点击【生成测试点】；测量点生成完毕后，点击右下角的【确定】。
 
-![测量点生成界面](assets/D_image7.png)
+![测量点生成界面](assets-NexAutoCailCalibration/D_image7.png)
 
 <p align="center">图7　测量点生成界面</p>
 
-![点位生成成功提示](assets/D_image8.png)
+![点位生成成功提示](assets-NexAutoCailCalibration/D_image8.png)
 
 <p align="center">图8　点位生成成功提示</p>
 
@@ -105,7 +105,7 @@ language: "zh-CN"
 
 XYZ限位中X-和Z-限位可以适当填大，特别注意的是X-，数值填小了有撞机的风险，如下图所示XYZ正反限位的位置，机器人运动到该位置，查看示教器的值并填写到软件。
 
-![X轴正反限位位置](assets/D_image9.png)
+![X轴正反限位位置](assets-NexAutoCailCalibration/D_image9.png)
 
 <p align="center">图9　X轴正反限位位置</p>
 
@@ -113,7 +113,7 @@ X正限位：机器人X轴正限位到达的最远距离。
 
 X反限位：机器人X轴反限位适当的距离。
 
-![Y轴正反限位位置](assets/D_image10.png)
+![Y轴正反限位位置](assets-NexAutoCailCalibration/D_image10.png)
 
 <p align="center">图10　Y轴正反限位位置</p>
 
@@ -121,7 +121,7 @@ Y正限位：机器人Y轴正限位到达的最远距离。
 
 Y反限位：机器人Y轴反限位到达的最远距离。
 
-![Z轴正反限位位置](assets/D_image11.png)
+![Z轴正反限位位置](assets-NexAutoCailCalibration/D_image11.png)
 
 <p align="center">图11　Z轴正反限位位置</p>
 
@@ -139,7 +139,7 @@ Z1为机器人底座到地面的距离。
 
 Z2为标定仪到地面的距离。
 
-![激光起点X、Z距离测量示意](assets/D_image12.png)
+![激光起点X、Z距离测量示意](assets-NexAutoCailCalibration/D_image12.png)
 
 <p align="center">图12　激光起点X、Z距离测量示意</p>
 
@@ -148,7 +148,7 @@ Z2为标定仪到地面的距离。
 - 填写0，需要标定仪正对机器人末端靶球；
 - 没有正对时，Y的值填直线L2与L1之间的距离值，靶球在标定仪左边填负值，反之填正值。
 
-![激光起点Y方向测量示意](assets/D_image13.png)
+![激光起点Y方向测量示意](assets-NexAutoCailCalibration/D_image13.png)
 
 <p align="center">图13　激光起点Y方向测量示意</p>
 
@@ -160,17 +160,17 @@ Z2为标定仪到地面的距离。
    - **停止**：停止标定过程
    - **单步**：单步执行点位
 
-![标定运行控制界面](assets/D_image14.png)
+![标定运行控制界面](assets-NexAutoCailCalibration/D_image14.png)
 
 <p align="center">图14　标定运行控制界面</p>
 
 3. 测试点跑完后，软件根据勾选的参数项，在校准后参数表格中生成新的校准后参数。（下图以六轴串联多关节机型为例，展示校准后参数截图。）
 
-![校准后参数表格](assets/D_image15.png)
+![校准后参数表格](assets-NexAutoCailCalibration/D_image15.png)
 
 <p align="center">图15　校准后参数表格（六轴串联多关节示例）</p>
 
-![耦合比参数表格](assets/D_image16.png)
+![耦合比参数表格](assets-NexAutoCailCalibration/D_image16.png)
 
 <p align="center">图16　耦合比参数表格</p>
 
@@ -184,7 +184,7 @@ Z2为标定仪到地面的距离。
 
 **同步参数到本地**：将控制器参数同步至软件界面。
 
-![同步参数到控制器](assets/D_image17.png)
+![同步参数到控制器](assets-NexAutoCailCalibration/D_image17.png)
 
 <p align="center">图17　同步参数到控制器</p>
 
@@ -194,7 +194,7 @@ Z2为标定仪到地面的距离。
 
 **保存**：将此次标定过程完整记录保存下来，生成".necal"工程文件；后续可通过【加载】在软件中重新打开。
 
-![文件菜单-PDF报告](assets/D_image18.png)
+![文件菜单-PDF报告](assets-NexAutoCailCalibration/D_image18.png)
 
 <p align="center">图18　文件菜单 - PDF报告</p>
 
@@ -206,11 +206,11 @@ Z2为标定仪到地面的距离。
 
 进入标定页面，点击"工具"，选择"间隙检测"，进入间隙检测页面。
 
-![工具菜单](assets/D_image19.png)
+![工具菜单](assets-NexAutoCailCalibration/D_image19.png)
 
 <p align="center">图19　工具菜单（间隙检测/数据采集入口）</p>
 
-![间隙检测页面](assets/D_image20.png)
+![间隙检测页面](assets-NexAutoCailCalibration/D_image20.png)
 
 <p align="center">图20　间隙检测页面</p>
 
@@ -227,19 +227,19 @@ Z2为标定仪到地面的距离。
 
   1. 设置/操作参数界面，打开【显示电机坐标位置及标定按钮】
 
-![设置/操作参数界面](assets/D_image21.png)
+![设置/操作参数界面](assets-NexAutoCailCalibration/D_image21.png)
 
 <p align="center">图21　设置/操作参数界面（显示电机坐标位置及标定按钮）</p>
 
 此时在监控/机器坐标界面可以看出多了一个电机位置坐标。
 
-![机器坐标界面](assets/D_image22.png)
+![机器坐标界面](assets-NexAutoCailCalibration/D_image22.png)
 
 <p align="center">图22　机器坐标界面（新增电机位置坐标显示）</p>
 
 在设置/机器人参数/零点位置界面多了一个【标记无间隙方向】按钮。
 
-![零点位置界面](assets/D_image23.png)
+![零点位置界面](assets-NexAutoCailCalibration/D_image23.png)
 
 <p align="center">图23　零点位置界面（标记无间隙方向按钮）</p>
 
@@ -247,7 +247,7 @@ Z2为标定仪到地面的距离。
 
 在设置/机器人参数/关节参数/其他参数界面中【齿轮反向间隙】设置一个值（例如填：10）。
 
-![关节参数界面](assets/D_image24.png)
+![关节参数界面](assets-NexAutoCailCalibration/D_image24.png)
 
 <p align="center">图24　关节参数界面（齿轮反向间隙设置）</p>
 
@@ -261,11 +261,11 @@ a. 动1轴+，因为齿轮反向间隙的值为10，所以电机位置在动1轴
 
 b. 当大于10之后点击【标记无间隙方向按钮】，会有标记成功的消息提示。
 
-![标记无间隙方向后的电机位置坐标](assets/D_image25.png)
+![标记无间隙方向后的电机位置坐标](assets-NexAutoCailCalibration/D_image25.png)
 
 <p align="center">图25　标记无间隙方向后的电机位置坐标</p>
 
-![标记无间隙方向成功提示](assets/D_image26.png)
+![标记无间隙方向成功提示](assets-NexAutoCailCalibration/D_image26.png)
 
 <p align="center">图26　标记无间隙方向成功提示</p>
 
@@ -273,17 +273,17 @@ b. 当大于10之后点击【标记无间隙方向按钮】，会有标记成功
 
 标记成功之后看监控机器人坐标和电机位置坐标的一轴坐标是否一样。
 
-![标记后机器人坐标与电机位置坐标对比](assets/D_image27.png)
+![标记后机器人坐标与电机位置坐标对比](assets-NexAutoCailCalibration/D_image27.png)
 
 <p align="center">图27　标记后机器人坐标与电机位置坐标对比</p>
 
 上电点动机器人一轴，点动一轴正方向时机器人坐标和电机位置坐标一致。
 
-![正方向点动](assets/D_image28.png)
+![正方向点动](assets-NexAutoCailCalibration/D_image28.png)
 
 <p align="center">图28　正方向点动：机器人坐标与电机位置坐标一致</p>
 
-![反方向点动](assets/D_image29.png)
+![反方向点动](assets-NexAutoCailCalibration/D_image29.png)
 
 <p align="center">图29　反方向点动：机器人坐标与电机位置坐标相差10</p>
 
@@ -295,19 +295,19 @@ b. 当大于10之后点击【标记无间隙方向按钮】，会有标记成功
 
 - **连续点采集**：动态连续采集点位信息，点击"开始"，标定仪会连续踩点；点击"停止"后会停止踩点；点击"导出"，会以CSV的格式进行导出。
 
-![连续点采集界面](assets/D_image30.png)
+![连续点采集界面](assets-NexAutoCailCalibration/D_image30.png)
 
 <p align="center">图30　连续点采集界面</p>
 
 - **单点采集**：采集单个点位信息。
 
-![单点采集界面](assets/D_image31.png)
+![单点采集界面](assets-NexAutoCailCalibration/D_image31.png)
 
 <p align="center">图31　单点采集界面</p>
 
 - **测距**：通过采集A、B两点的点位信息自动进行两点之间直线段距离计算。
 
-![测距界面](assets/D_image32.png)
+![测距界面](assets-NexAutoCailCalibration/D_image32.png)
 
 <p align="center">图32　测距界面</p>
 
@@ -317,19 +317,19 @@ b. 当大于10之后点击【标记无间隙方向按钮】，会有标记成功
 
 - **语言**：目前支持中文、英文互换。
 
-![设置-语言界面](assets/D_image33.png)
+![设置-语言界面](assets-NexAutoCailCalibration/D_image33.png)
 
 <p align="center">图33　设置-语言界面</p>
 
 - **标定仪**：设置激光标定仪单点测量精度，范围为（0.005～5）。
 
-![设置-标定仪界面](assets/D_image34.png)
+![设置-标定仪界面](assets-NexAutoCailCalibration/D_image34.png)
 
 <p align="center">图34　设置-标定仪界面</p>
 
 - **标定模式**：设置标定默认参数，更改后点击保存立即生效。其中"追加首点"用于追加标定点位的过渡点。
 
-![设置-标定模式界面](assets/D_image35.png)
+![设置-标定模式界面](assets-NexAutoCailCalibration/D_image35.png)
 
 <p align="center">图35　设置-标定模式界面</p>
 
@@ -343,7 +343,7 @@ b. 当大于10之后点击【标记无间隙方向按钮】，会有标记成功
 
 进入校准界面前，标定刚度选择"是"。
 
-![标定刚度设置及刚度参数列界面](assets/D_image36.png)
+![标定刚度设置及刚度参数列界面](assets-NexAutoCailCalibration/D_image36.png)
 
 <p align="center">图36　标定刚度设置及刚度参数列界面</p>
 

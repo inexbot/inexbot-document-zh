@@ -16,13 +16,13 @@ language: "zh-CN"
 
 双击打开软件，项目选择“性能测试”，标定模式选择“单靶球标定”，点击进入；如果从标定界面进入性能测试，直接关闭标定界面，选择项目和标定模式后进入性能测试。
 
-![XD\_image1.png](assets/XD_image1.png)
+![XD\_image1.png](assets-NexAutoCailSingleBall/XD_image1.png)
 
 图1　软件项目与标定模式选择界面
 
 进入性能测试后填写弹窗内容，根据机器人实际填写
 
-![XD\_image2.png](assets/XD_image2.png)
+![XD\_image2.png](assets-NexAutoCailSingleBall/XD_image2.png)
 
 图2　性能测试机器人信息填写弹窗
 
@@ -30,7 +30,7 @@ language: "zh-CN"
 
 如果是已经填写过信息的机器人，下拉“铭牌库”下拉框，选择对应的机器人点击【确定】即可
 
-![XD\_image3.png](assets/XD_image3.png)
+![XD\_image3.png](assets-NexAutoCailSingleBall/XD_image3.png)
 
 图3　铭牌库机器人选择界面
 
@@ -42,7 +42,7 @@ language: "zh-CN"
 
 确认位姿测试平面和轨迹测试平面。点击【工作空间】，如下图所示：
 
-![XD\_image4.png](assets/XD_image4.png)
+![XD\_image4.png](assets-NexAutoCailSingleBall/XD_image4.png)
 
 图4　工作空间设置界面
 
@@ -56,13 +56,13 @@ language: "zh-CN"
 
 点击【坐标标定】，如下图所示：
 
-![XD\_image5.png](assets/XD_image5.png)
+![XD\_image5.png](assets-NexAutoCailSingleBall/XD_image5.png)
 
 图5　坐标转换（基座标标定）界面
 
 点击【开始】（机器人处于上电状态），机器人及激光标定仪会自动进行标定，标定完成后右下角会有绿色弹窗弹出，如下图所示：
 
-![XD\_image6.png](assets/XD_image6.png)
+![XD\_image6.png](assets-NexAutoCailSingleBall/XD_image6.png)
 
 图6　基座标转换成功提示弹窗
 
@@ -80,7 +80,7 @@ language: "zh-CN"
 
 位姿准确度（ATp）是指机器人实际达到的位姿与指令位姿之间的偏差程度；位姿重复性（RTp）是指机器人从不同方向或多次重复运动到同一目标位姿时，各实际位姿之间的一致程度
 
-![XD\_image7.png](assets/XD_image7.png)
+![XD\_image7.png](assets-NexAutoCailSingleBall/XD_image7.png)
 
 图7　位姿准确度和位姿重复性测试界面
 
@@ -104,7 +104,7 @@ language: "zh-CN"
 
 图例说明：鼠标单击后会显示相应的文字说明，单击后如下图所示，有明确的作用、数据来源、计算方式等。鼠标再次单击后会图注说明会自动退出
 
-![XD\_image8.png](assets/XD_image8.png)
+![XD\_image8.png](assets-NexAutoCailSingleBall/XD_image8.png)
 
 图8　数据图图例说明示例
 
@@ -112,13 +112,13 @@ language: "zh-CN"
 
 显示图例：点击后显示或不显示图例，如下图所示
 
-![XD\_image9.png](assets/XD_image9.png)
+![XD\_image9.png](assets-NexAutoCailSingleBall/XD_image9.png)
 
 图9　数据图显示图例示例
 
 独立窗口显示：点击后会将当前图标独立显示，如下图所示
 
-![XD\_image10.png](assets/XD_image10.png)
+![XD\_image10.png](assets-NexAutoCailSingleBall/XD_image10.png)
 
 图10　数据图独立窗口显示示例
 
@@ -128,7 +128,7 @@ language: "zh-CN"
 
 多方向位姿准确度变动（vAPp）是指从不同方向接近同一目标位姿时，机器人实际位姿准确度的变化情况
 
-![XD\_image11.png](assets/XD_image11.png)
+![XD\_image11.png](assets-NexAutoCailSingleBall/XD_image11.png)
 
 图11　多方向位姿准确度变动测试界面
 
@@ -154,7 +154,7 @@ language: "zh-CN"
 
 距离准确度（ADp）是指机器人实际移动距离与指令移动距离之间的偏差；距离重复性（RDp）是指多次重复执行相同距离运动时，实际运动距离的一致程度
 
-![XD\_image12.png](assets/XD_image12.png)
+![XD\_image12.png](assets-NexAutoCailSingleBall/XD_image12.png)
 
 图12　距离准确度和距离重复性测试界面
 
@@ -178,7 +178,7 @@ language: "zh-CN"
 
 位置稳定时间（t）是指机器人运动到目标位置后，实际位置进入规定门限带并保持稳定所需要的时间；位置超调量（OV）是指机器人到达目标位置过程中，超过目标位置的最大偏差
 
-![XD\_image13.png](assets/XD_image13.png)
+![XD\_image13.png](assets-NexAutoCailSingleBall/XD_image13.png)
 
 图13　位置稳定时间和位置超调量测试界面
 
@@ -206,7 +206,7 @@ language: "zh-CN"
 
 互换性是指在相同条件下，更换机器人或重新安装后，其达到规定性能的一致程度
 
-![XD\_image14.png](assets/XD_image14.png)
+![XD\_image14.png](assets-NexAutoCailSingleBall/XD_image14.png)
 
 图14　互换性测试界面
 
@@ -230,7 +230,7 @@ language: "zh-CN"
 
 轨迹准确度（ATp）是指机器人实际运动轨迹与理论指令轨迹之间的偏差程度；轨迹重复性（RTp）是指多次重复执行同一轨迹时，各次实际轨迹之间的一致程度；轨迹速度特性（RV）是指机器人执行规定轨迹时，实际运动速度与指令速度之间的特性及变化情况。轨迹速度重复性(RV)、轨迹速度波动(FV)
 
-![XD\_image15.png](assets/XD_image15.png)
+![XD\_image15.png](assets-NexAutoCailSingleBall/XD_image15.png)
 
 图15　轨迹准确度和轨迹重复性测试界面
 
@@ -258,7 +258,7 @@ language: "zh-CN"
 
 重复定向轨迹准确度（ATp）是指在重复执行规定轨迹并保持规定末端姿态条件下，对实际轨迹准确程度进行评价（简称与轨迹准确度相同，国标十四项也是如此，重复定向轨迹准确度与轨迹准确度的差异是带了工具手并且加上姿态进行运行）
 
-![XD\_image16.png](assets/XD_image16.png)
+![XD\_image16.png](assets-NexAutoCailSingleBall/XD_image16.png)
 
 图16　重复定向轨迹准确度测试界面
 
@@ -286,7 +286,7 @@ language: "zh-CN"
 
 拐角偏差是指机器人执行包含拐角的轨迹时，实际运动轨迹在拐角区域相对于理论轨迹的偏离程度。CR（Cut Round）为走直线时拐角被削圆的量；CO（Corner Over）为冲过拐角的过冲量；速度下降百分比为过拐角时相对直段稳态速度的下降幅度
 
-![XD\_image17.png](assets/XD_image17.png)
+![XD\_image17.png](assets-NexAutoCailSingleBall/XD_image17.png)
 
 图17　拐角偏差测试界面
 
@@ -312,7 +312,7 @@ language: "zh-CN"
 
 最小定位时间是指在规定运动距离和精度要求下，机器人从一个位置运动到另一个位置并达到规定定位要求所需的最短时间
 
-![XD\_image18.png](assets/XD_image18.png)
+![XD\_image18.png](assets-NexAutoCailSingleBall/XD_image18.png)
 
 图18　最小定位时间测试界面
 
@@ -332,7 +332,7 @@ language: "zh-CN"
 
 静态柔顺性是指机器人在静态外力（分别有X+、X-、Y+、Y-、Z+、Z-等六个方向分别施加的力）作用下，末端产生位移或姿态变化的程度
 
-![XD\_image19.png](assets/XD_image19.png)
+![XD\_image19.png](assets-NexAutoCailSingleBall/XD_image19.png)
 
 图19　静态柔顺性测试界面
 
@@ -350,7 +350,7 @@ language: "zh-CN"
 
 摆动偏差是指机器人在摆动运动过程中，实际摆动参数与指令摆动参数之间的偏差，用于评估机器人的摆动控制精度。摆动是轨迹上一个或多个运动的组合。WS 为摆幅偏差百分比（实际摆幅相对指令摆幅的偏差），WF 为摆频偏差百分比
 
-![XD\_image20.png](assets/XD_image20.png)
+![XD\_image20.png](assets-NexAutoCailSingleBall/XD_image20.png)
 
 图20　摆动偏差测试界面
 
@@ -378,7 +378,7 @@ language: "zh-CN"
 
 # 3、文件、工具、设置使用
 
-![XD\_image21.png](assets/XD_image21.png)
+![XD\_image21.png](assets-NexAutoCailSingleBall/XD_image21.png)
 
 图21　PDF报告导出示例
 
@@ -394,13 +394,13 @@ language: "zh-CN"
 
 点云查看器可通过现有测试项及以往测试项数据分析点位。
 
-![XD\_image22.png](assets/XD_image22.png)
+![XD\_image22.png](assets-NexAutoCailSingleBall/XD_image22.png)
 
 图22　点云查看器主界面
 
 “从CSV导入点云”，通过数据采集功能采集轨迹点位信息进行分析；“导入测试测量点”，根据现有已经测试了的数据进行分析，如下图所示，选择已经测试了的勾选上点击【确定】，鼠标右键选中后用滚轮进行缩放，通过右侧通道勾选再次选择详细信息
 
-![XD\_image23.png](assets/XD_image23.png)
+![XD\_image23.png](assets-NexAutoCailSingleBall/XD_image23.png)
 
 图23　点云导入与分析界面
 
@@ -410,7 +410,7 @@ language: "zh-CN"
 
 测量：测量点位距离，选择一个点位进行双击后再选择另外一个点位双击，自动计算出两点间的距离
 
-![XD\_image24.png](assets/XD_image24.png)
+![XD\_image24.png](assets-NexAutoCailSingleBall/XD_image24.png)
 
 图24　点云测量功能界面
 
@@ -430,7 +430,7 @@ language: "zh-CN"
 
 进行不同语言的切换，目前有中、英两种，切换后需要重启才生效
 
-![XD\_image25.png](assets/XD_image25.png)
+![XD\_image25.png](assets-NexAutoCailSingleBall/XD_image25.png)
 
 图25　语言切换设置界面
 
@@ -438,7 +438,7 @@ language: "zh-CN"
 
 修改标定仪单点采集精度，修改后立即生效
 
-![XD\_image26.png](assets/XD_image26.png)
+![XD\_image26.png](assets-NexAutoCailSingleBall/XD_image26.png)
 
 图26　标定仪参数设置界面
 
@@ -446,7 +446,7 @@ language: "zh-CN"
 
 修改运动过程中的参数及十四项性能测试的基本参数
 
-![XD\_image27.png](assets/XD_image27.png)
+![XD\_image27.png](assets-NexAutoCailSingleBall/XD_image27.png)
 
 图27　性能测试模式参数设置界面
 

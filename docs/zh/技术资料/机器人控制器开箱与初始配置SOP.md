@@ -42,21 +42,21 @@ language: "zh-CN"
 2. 按装箱清单确认物料齐全。
 3. 检查产品是否完整，有无划痕或破损。
 
-![控制器开箱检查，原文第 3 页](assets/控制器开箱检查.png)
+![控制器开箱检查，原文第 3 页](assets-ControllerStartupSOP/控制器开箱检查.png)
 
 ### 示教器
 
 1. 检查示教器线缆是否破损或有划痕。
 2. 检查 USB 接口和使能按键。
 
-![示教器开箱检查，原文第 4 页](assets/示教器开箱检查.png)
+![示教器开箱检查，原文第 4 页](assets-ControllerStartupSOP/示教器开箱检查.png)
 
 ### IO 板
 
 1. 检查 IO 板是否破损或有划痕。
 2. 检查端子是否齐全，有无丢失。
 
-![IO 板开箱检查，原文第 5 页](assets/IO板开箱检查.png)
+![IO 板开箱检查，原文第 5 页](assets-ControllerStartupSOP/IO板开箱检查.png)
 
 ## 产品接线
 
@@ -67,7 +67,7 @@ language: "zh-CN"
 - IO 板端子图中标有 24V+ 和 0V−。
 - 图中标注将线缆接入伺服 IN 口，并连接示教器。
 
-![机器人产品接线总览，原文第 7 页](assets/接线总览.png)
+![机器人产品接线总览，原文第 7 页](assets-ControllerStartupSOP/接线总览.png)
 
 ### 端子与连接说明
 
@@ -76,7 +76,7 @@ language: "zh-CN"
 - 网线接入控制器上的控制器网口。
 - 航插线插入示教器。
 
-![控制器与示教器接线细节，原文第 8 页](assets/示教器与控制器接线.png)
+![控制器与示教器接线细节，原文第 8 页](assets-ControllerStartupSOP/示教器与控制器接线.png)
 
 ## 版本升级与机器人参数设置
 
@@ -89,7 +89,7 @@ language: "zh-CN"
 
 原文界面标注：在系统设置中查看版本升级；按需要确认或取消并进入升级页面；选择要升级的版本；选择要上传的文件。
 
-![版本检查与升级界面，原文第 10 页](assets/版本升级界面.png)
+![版本检查与升级界面，原文第 10 页](assets-ControllerStartupSOP/版本升级界面.png)
 
 ### 机器人参数设置
 
@@ -105,14 +105,14 @@ language: "zh-CN"
 
 原文界面标注：检查机器人参数；ENI 设置/伺服设置；机器人类型；伺服选择；检查 DH 参数；检查机器人参数零点位置；系统设置中导出/导入控制器配置。
 
-![参数界面和方向设置，原文第 12 页](assets/机器人参数设置.png)
+![参数界面和方向设置，原文第 12 页](assets-ControllerStartupSOP/机器人参数设置.png)
 
 ## 测试流程
 
 1. 切换到直角坐标系。
 2. 测试笛卡尔坐标系的 X、Y、Z 方向是否与图示一致。
 
-![直角坐标方向示意，原文第 14 页](assets/直角坐标方向.png)
+![直角坐标方向示意，原文第 14 页](assets-ControllerStartupSOP/直角坐标方向.png)
 
 ## 常见问题
 
@@ -131,7 +131,7 @@ language: "zh-CN"
 
 图中还标有尺寸参数 L1 至 L7。方向和参数应结合具体机器人型号核对。
 
-![机器人关节方向参考，原文第 15 页](assets/关节方向参考.png)
+![机器人关节方向参考，原文第 15 页](assets-ControllerStartupSOP/关节方向参考.png)
 
 ### 连接断开
 
@@ -152,7 +152,7 @@ language: "zh-CN"
 
 原文图片标注了伺服网线和指示灯，并显示 ERR、RUN 指示灯标签，以及 ENI 配置列表中的“从站”“型号”“伺服编号”。
 
-![伺服指示灯与 ENI 检查界面，原文第 17 页](assets/伺服检测.png)
+![伺服指示灯与 ENI 检查界面，原文第 17 页](assets-ControllerStartupSOP/伺服检测.png)
 
 ## QA
 
