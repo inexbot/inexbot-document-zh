@@ -118,7 +118,10 @@ async function copyLinkedAttachments(srcDir: string, outDir: string) {
       if (bang === '!') continue
       let target = rawTarget.split('#')[0].split('?')[0]
       if (!target || /^(https?:)?\/\//.test(target) || /^(mailto|tel):/.test(target)) continue
-      if (/\.(md|html)$/i.test(target) || target.endsWith('/')) continue
+      // .md 链接是 VitePress 页面（构建自动生成）；.html 目标可能是源码里的
+      // 静态工具页（如 Modbus地址码查询.html），必须复制——指向生成页的 .html
+      // 链接在源码中没有实体文件，stat 失败会自动跳过，不会误复制。
+      if (/\.md$/i.test(target) || target.endsWith('/')) continue
       let decoded: string
       try { decoded = decodeURIComponent(target) } catch { decoded = target }
       const abs = target.startsWith('/')
