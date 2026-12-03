@@ -4,7 +4,9 @@ import { join, extname, basename, dirname, resolve, relative } from 'path'
 
 // VitePress 默认的 KNOWN_EXTENSIONS 表里没有这些扩展名，会被误判为页面链接而追加 .html。
 // 通过官方环境变量补充，让这类附件链接保持原样。
-process.env.VITE_EXTRA_EXTENSIONS = [process.env.VITE_EXTRA_EXTENSIONS, 'sh', 'py', 'bat', 'ps1', 'docx', 'xlsx', 'pptx', 'xls', '7z', 'rar', 'tar', 'xz', 'bz2', 'log', 'ini'].filter(Boolean).join(',')
+// html 也必须在列：静态 HTML 工具页（如 技术资料/assets/Modbus地址码查询.html）会被
+// SPA 路由当成站内页面拦截点击（找不到页面数据就渲染 404），加入后点击走真实整页加载。
+process.env.VITE_EXTRA_EXTENSIONS = [process.env.VITE_EXTRA_EXTENSIONS, 'html', 'sh', 'py', 'bat', 'ps1', 'docx', 'xlsx', 'pptx', 'xls', '7z', 'rar', 'tar', 'xz', 'bz2', 'log', 'ini'].filter(Boolean).join(',')
 
 // 递归扫描目录生成侧边栏
 async function buildSidebar(dir: string, prefix = '', skipDirs: string[] = []): Promise<DefaultTheme.SidebarItem[]> {
